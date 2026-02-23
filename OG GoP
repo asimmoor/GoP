@@ -87,7 +87,7 @@
       "username": "GoP",
       "password": "GoP",
       "expire_date": "2030-03-25",
-      "device_limit": 3
+      "device_limit": 99
     },
     {
       "username": "14aykey",
